@@ -52,7 +52,7 @@ Authorization code grant is the most common type for most sites. Work flow chart
 
 
 
-```
+``` php
 use Eva\EvaOAuth\OAuth2\Client;
 use Eva\EvaOAuth\OAuth2\Providers;
 
@@ -95,7 +95,7 @@ Location: http://oauth.evaengine.com/EvaOAuth/examples/access.php?provider=faceb
 - redirect_uri
 - state
 
-```
+``` php
 $token = $client->getAccessToken(new Providers\Facebook());
 ```
 
@@ -126,7 +126,7 @@ access_token=tokenvalue&expires=5125751
 
 Now client able to access protected resources with access token.
 
-```
+``` php
 $httpClient = new Eva\EvaOAuth\AuthorizedHttpClient($token);
 $response = $httpClient->get('https://graph.facebook.com/me');
 ```
