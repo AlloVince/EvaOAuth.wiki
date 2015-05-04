@@ -99,7 +99,7 @@ Location: http://oauth.evaengine.com/EvaOAuth/examples/access.php?
 **Step (F)** Consumer requests an access token from provider by request token and verification code.
 
 ``` php
-$accessToken = $consumer->getAccessToken(new Providers\Twitter());
+$accessToken = $consumer->getAccessToken(new Providers\Twitter(), $_GET, $requestToken);
 ```
 
 Actual request is:
